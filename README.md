@@ -28,13 +28,6 @@ I am a B.Tech ECE student at the **Rajiv Gandhi Institute of Petroleum Technolog
 
 ---
 
-### 📊 GitHub Stats
-
-![Divyam's GitHub Stats](https://github-readme-stats.vercel.app/api?username=divypat2029&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=divypat2029&layout=compact&theme=tokyonight)
-
----
-
 ### 🤝 Connect with Me
 * 💼 **LinkedIn:** [linkedin.com/in/divyam-kumar-02b210368](https://www.linkedin.com/in/divyam-kumar-02b210368)
 * 📧 **Email:** [divyamkumar2029@gmail.com](mailto:divyamkumar2029@gmail.com)
