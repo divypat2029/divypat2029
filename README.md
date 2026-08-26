@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Divyam Kumar
 
-### 🚀 2nd Year Undergraduate Electronics & Communication Engineer | AI & IoT Enthusiast
+### 🚀 2nd Year Undergraduate Electronics & Communication Engineer | AI,IoT, VLSI Enthusiast
 
 I am a B.Tech ECE student at the **Rajiv Gandhi Institute of Petroleum Technology (Institute of National Importance)**. I am passionate about leveraging embedded systems, IoT hardware, and Artificial Intelligence to solve real-world infrastructure and safety challenges.
 
