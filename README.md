@@ -8,11 +8,9 @@ I am a B.Tech ECE student at the **Rajiv Gandhi Institute of Petroleum Technolog
 
 ### 🛠️ Tech Stack & Skills
 
-* **Programming Languages:** C, C++, Java, Python, JavaScript, HTML, CSS
+* **Programming Languages:** C, Python, Verilog, SystemVerilog 
 * 
 * **Electronics & Hardware:** Circuit Analysis, Arduino, Hardware Description Languages (VHDL/Verilog), Semiconductors (MOSFETs, JFETs, Diodes)
-* 
-* **AI & Software Tools:** Generative AI, LLM Classifiers, Firebase, AutoCAD, LaTeX
 
 ---
 
